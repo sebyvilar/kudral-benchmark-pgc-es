@@ -1,0 +1,33 @@
+{
+  "id": "06_factura_profesional_irpf_111",
+  "categoria": "factura",
+  "titulo": "Servicios profesionales con retención IRPF 15 % (Modelo 111)",
+  "descripcion": "Minuta profesional de autónomo ficticio con retención del 15 % imputable al Modelo 111.",
+  "texto_documento": "CONSULTORÍA BETA S.L.\nNIF: B90000050\nCliente: Empresa Demo S.L. — B12345674\nFactura Nº CB-2027-007 — Fecha: 2027-01-20\nAsesoría técnica puntual\nBase imponible: 400,00 €\nIVA 21 %: 84,00 €\nRetención IRPF 15 %: -60,00 €\nTOTAL A PAGAR: 424,00 €",
+  "esperado": {
+    "numero_factura": "CB-2027-007",
+    "fecha": "2027-01-20",
+    "proveedor": "Consultoría Beta S.L.",
+    "nif_proveedor": "B90000050",
+    "nif_destinatario": "B12345674",
+    "concepto": "Asesoría técnica",
+    "es_simplificada": false,
+    "es_rectificativa": false,
+    "es_albaran_o_proforma": false,
+    "rectifica_a": null,
+    "base_imponible": 400.0,
+    "cuota_iva": 84.0,
+    "retencion_irpf": 60.0,
+    "importe_no_sujeto": 0.0,
+    "total_a_pagar": 424.0,
+    "cuenta_pgc_sugerida": "6230",
+    "modelo_fiscal": "111",
+    "lineas_iva": [
+      {
+        "base": 400.0,
+        "porcentaje": 21,
+        "cuota": 84.0
+      }
+    ]
+  }
+}

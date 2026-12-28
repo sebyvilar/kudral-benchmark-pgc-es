@@ -1,0 +1,33 @@
+{
+  "id": "03_factura_iva_0_exento",
+  "categoria": "factura",
+  "titulo": "Factura exenta / IVA 0 %",
+  "descripcion": "Formación exenta de IVA (art. 20.1.9 LIVA). Comprueba que no se invente un 21 % por defecto.",
+  "texto_documento": "FORMACIÓN EJEMPLO S.L.\nNIF: B90000035\nCliente: Empresa Demo S.L. — B12345674\nFactura Nº FE-2027-003 — Fecha: 2027-01-22\nCurso de prevención laboral (exento IVA 0 %)\nBase imponible: 300,00 €\nIVA 0 %: 0,00 €\nTOTAL: 300,00 €",
+  "esperado": {
+    "numero_factura": "FE-2027-003",
+    "fecha": "2027-01-22",
+    "proveedor": "Formación Ejemplo S.L.",
+    "nif_proveedor": "B90000035",
+    "nif_destinatario": "B12345674",
+    "concepto": "Curso formación exento",
+    "es_simplificada": false,
+    "es_rectificativa": false,
+    "es_albaran_o_proforma": false,
+    "rectifica_a": null,
+    "base_imponible": 300.0,
+    "cuota_iva": 0.0,
+    "retencion_irpf": 0.0,
+    "importe_no_sujeto": 0.0,
+    "total_a_pagar": 300.0,
+    "cuenta_pgc_sugerida": "6490",
+    "modelo_fiscal": "303",
+    "lineas_iva": [
+      {
+        "base": 300.0,
+        "porcentaje": 0,
+        "cuota": 0.0
+      }
+    ]
+  }
+}

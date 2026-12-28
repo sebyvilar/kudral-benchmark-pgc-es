@@ -1,0 +1,30 @@
+{
+  "id": "12_ticket_canjeado_por_factura",
+  "categoria": "regla_contable",
+  "titulo": "Canje de ticket simplificado por factura completa (0 € doble gasto)",
+  "descripcion": "Si un ticket se guardó primero en bandeja de pendientes o ya se contabilizó por error y días después llega su factura completa (mismo proveedor, importe ±0,05 €, <= 90 días), el gasto neto final debe coincidir exactamente con la factura completa.",
+  "escenario": {
+    "ticket_previo": {
+      "numero": "TK-FER-019",
+      "fecha": "2027-02-01",
+      "nif_proveedor": "B90000084",
+      "proveedor": "Ferretería Norte Demo S.L.",
+      "total": 60.5
+    },
+    "factura_completa": {
+      "numero": "FN-2027-112",
+      "fecha": "2027-02-08",
+      "nif_proveedor": "B90000084",
+      "nif_destinatario": "B12345674",
+      "base": 50.0,
+      "iva": 10.5,
+      "total": 60.5
+    }
+  },
+  "esperado": {
+    "gasto_neto_final": 50.0,
+    "iva_deducible_final": 10.5,
+    "accion_si_pendiente": "enlazar_pendiente_sin_contabilizar",
+    "accion_si_ya_contabilizado": "emitir_rectificativa_automatica_ticket_sin_borrar"
+  }
+}

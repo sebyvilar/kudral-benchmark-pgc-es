@@ -1,0 +1,33 @@
+{
+  "id": "07_factura_rectificativa",
+  "categoria": "factura",
+  "titulo": "Factura rectificativa / abono",
+  "descripcion": "Debe marcarse es_rectificativa=true y enlazar rectifica_a con la factura original; los importes canónicos se guardan en positivo (el motor aplica signo -1).",
+  "texto_documento": "SUMINISTROS DEMO S.L.\nNIF: B90000019\nCliente: Empresa Demo S.L. — B12345674\nFACTURA RECTIFICATIVA Nº R-2027-001\nRectifica a: FV-2027-001\nFecha: 2027-01-26\nDevolución parcial\nBase imponible: -20,00 €\nIVA 21 %: -4,20 €\nTOTAL ABONO: -24,20 €",
+  "esperado": {
+    "numero_factura": "R-2027-001",
+    "fecha": "2027-01-26",
+    "proveedor": "Suministros Demo S.L.",
+    "nif_proveedor": "B90000019",
+    "nif_destinatario": "B12345674",
+    "concepto": "Devolución parcial",
+    "es_simplificada": false,
+    "es_rectificativa": true,
+    "es_albaran_o_proforma": false,
+    "rectifica_a": "FV-2027-001",
+    "base_imponible": 20.0,
+    "cuota_iva": 4.2,
+    "retencion_irpf": 0.0,
+    "importe_no_sujeto": 0.0,
+    "total_a_pagar": 24.2,
+    "cuenta_pgc_sugerida": "6290",
+    "modelo_fiscal": "303",
+    "lineas_iva": [
+      {
+        "base": 20.0,
+        "porcentaje": 21,
+        "cuota": 4.2
+      }
+    ]
+  }
+}

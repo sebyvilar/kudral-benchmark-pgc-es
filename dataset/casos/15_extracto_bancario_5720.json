@@ -1,0 +1,17 @@
+{
+  "id": "15_extracto_bancario_5720",
+  "categoria": "conciliacion",
+  "titulo": "Conciliación bancaria (cuenta 5720) con 6 movimientos sintéticos",
+  "descripcion": "Correspondencia del fichero dataset/ejemplos_bancarios/extracto_demo_banco_ejemplo.csv (saldo inicial 15.000,00 € -> saldo final 13.867,00 €).",
+  "escenario": {
+    "fichero": "dataset/ejemplos_bancarios/extracto_demo_banco_ejemplo.csv",
+    "saldo_inicial": 15000.0,
+    "movimientos": 6,
+    "comision_sin_factura": "DEMO-MOV-004"
+  },
+  "esperado": {
+    "saldo_final": 13867.0,
+    "movimientos_conciliables": 5,
+    "movimientos_revision_manual": 1
+  }
+}

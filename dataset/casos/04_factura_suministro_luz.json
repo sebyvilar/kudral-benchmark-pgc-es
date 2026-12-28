@@ -1,0 +1,33 @@
+{
+  "id": "04_factura_suministro_luz",
+  "categoria": "factura",
+  "titulo": "Suministro eléctrico (trampa Impuesto Eléctrico + alquiler contador)",
+  "descripcion": "El Impuesto Eléctrico y el alquiler de equipo ya forman parte de la base del IVA; NO deben duplicarse en importe_no_sujeto.",
+  "texto_documento": "ENERGÍA SINTÉTICA S.A.\nNIF: A90000092\nTitular: Empresa Demo S.L. — B12345674\nFactura Nº LUZ-2027-0101 — Fecha: 2027-01-25\nTérmino potencia y energía: 185,00 €\nImpuesto eléctrico (incluido en B.I.): 9,46 €\nAlquiler equipo medida (incluido en B.I.): 5,54 €\nBase imponible IVA 21 %: 200,00 €\nIVA 21 %: 42,00 €\nTOTAL FACTURA: 242,00 €",
+  "esperado": {
+    "numero_factura": "LUZ-2027-0101",
+    "fecha": "2027-01-25",
+    "proveedor": "Energía Sintética S.A.",
+    "nif_proveedor": "A90000092",
+    "nif_destinatario": "B12345674",
+    "concepto": "Suministro eléctrico",
+    "es_simplificada": false,
+    "es_rectificativa": false,
+    "es_albaran_o_proforma": false,
+    "rectifica_a": null,
+    "base_imponible": 200.0,
+    "cuota_iva": 42.0,
+    "retencion_irpf": 0.0,
+    "importe_no_sujeto": 0.0,
+    "total_a_pagar": 242.0,
+    "cuenta_pgc_sugerida": "6280",
+    "modelo_fiscal": "303",
+    "lineas_iva": [
+      {
+        "base": 200.0,
+        "porcentaje": 21,
+        "cuota": 42.0
+      }
+    ]
+  }
+}

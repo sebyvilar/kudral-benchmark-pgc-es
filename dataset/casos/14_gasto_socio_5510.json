@@ -1,0 +1,20 @@
+{
+  "id": "14_gasto_socio_5510",
+  "categoria": "socios",
+  "titulo": "Gasto adelantado por socio (cuenta 5510) y reembolso",
+  "descripcion": "Cuando un socio paga una factura de su bolsillo, se salda el proveedor contra la cuenta 5510 (no queda pendiente en conciliación bancaria 5720) hasta su reembolso.",
+  "escenario": {
+    "socio": "Socio Demo A",
+    "dni": "00000002W",
+    "factura_numero": "FV-2027-055",
+    "nif_proveedor": "B90000019",
+    "total_factura": 121.0,
+    "reembolso_fecha": "2027-02-12",
+    "reembolso_importe": 121.0
+  },
+  "esperado": {
+    "saldo_5510_tras_factura": 121.0,
+    "saldo_5510_tras_reembolso": 0.0,
+    "pendiente_en_banco_tras_factura": false
+  }
+}

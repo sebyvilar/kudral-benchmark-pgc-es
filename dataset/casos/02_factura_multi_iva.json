@@ -1,0 +1,43 @@
+{
+  "id": "02_factura_multi_iva",
+  "categoria": "factura",
+  "titulo": "Factura completa multi-IVA (4 %, 10 % y 21 %)",
+  "descripcion": "Evalúa que el modelo desglose correctamente tres tipos de IVA simultáneos sin mezclar bases.",
+  "texto_documento": "PAPELERÍA MODELO S.L.\nCIF: B90000027\nDestinatario: Empresa Demo S.L. (B12345674)\nFactura Nº PM-2027-014 — Fecha: 18/01/2027\nBase 4 %: 50,00 € | Cuota 4 %: 2,00 €\nBase 10 %: 80,00 € | Cuota 10 %: 8,00 €\nBase 21 %: 100,00 € | Cuota 21 %: 21,00 €\nTotal Base Imponible: 230,00 €\nTotal IVA: 31,00 €\nTOTAL: 261,00 €",
+  "esperado": {
+    "numero_factura": "PM-2027-014",
+    "fecha": "2027-01-18",
+    "proveedor": "Papelería Modelo S.L.",
+    "nif_proveedor": "B90000027",
+    "nif_destinatario": "B12345674",
+    "concepto": "Libros, alimentación oficina y material",
+    "es_simplificada": false,
+    "es_rectificativa": false,
+    "es_albaran_o_proforma": false,
+    "rectifica_a": null,
+    "base_imponible": 230.0,
+    "cuota_iva": 31.0,
+    "retencion_irpf": 0.0,
+    "importe_no_sujeto": 0.0,
+    "total_a_pagar": 261.0,
+    "cuenta_pgc_sugerida": "6290",
+    "modelo_fiscal": "303",
+    "lineas_iva": [
+      {
+        "base": 50.0,
+        "porcentaje": 4,
+        "cuota": 2.0
+      },
+      {
+        "base": 80.0,
+        "porcentaje": 10,
+        "cuota": 8.0
+      },
+      {
+        "base": 100.0,
+        "porcentaje": 21,
+        "cuota": 21.0
+      }
+    ]
+  }
+}

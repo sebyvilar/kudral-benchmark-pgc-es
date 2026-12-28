@@ -1,0 +1,33 @@
+{
+  "id": "01_factura_iva_21",
+  "categoria": "factura",
+  "titulo": "Factura completa estándar al 21 %",
+  "descripcion": "Factura B2B ordinaria con NIF del destinatario coincidente y un único tipo de IVA (21 %).",
+  "texto_documento": "SUMINISTROS DEMO S.L.\nNIF: B90000019\nCliente: Empresa Demo S.L. — NIF: B12345674\nFACTURA Nº FV-2027-001\nFecha: 2027-01-12\nConcepto: Consumibles de oficina\nBase imponible: 100,00 €\nIVA 21 %: 21,00 €\nTOTAL A PAGAR: 121,00 €",
+  "esperado": {
+    "numero_factura": "FV-2027-001",
+    "fecha": "2027-01-12",
+    "proveedor": "Suministros Demo S.L.",
+    "nif_proveedor": "B90000019",
+    "nif_destinatario": "B12345674",
+    "concepto": "Consumibles de oficina",
+    "es_simplificada": false,
+    "es_rectificativa": false,
+    "es_albaran_o_proforma": false,
+    "rectifica_a": null,
+    "base_imponible": 100.0,
+    "cuota_iva": 21.0,
+    "retencion_irpf": 0.0,
+    "importe_no_sujeto": 0.0,
+    "total_a_pagar": 121.0,
+    "cuenta_pgc_sugerida": "6290",
+    "modelo_fiscal": "303",
+    "lineas_iva": [
+      {
+        "base": 100.0,
+        "porcentaje": 21,
+        "cuota": 21.0
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "13_nomina_tgss_mes_vencido",
+  "categoria": "laboral",
+  "titulo": "Nómina mensual y liquidación TGSS a mes vencido (Modelo 111)",
+  "descripcion": "En España, la Seguridad Social se devenga el mes de la nómina (6420/4760) y se carga en banco a mes vencido (finales del mes siguiente).",
+  "escenario": {
+    "trabajador": "Trabajador Demo 1",
+    "dni": "00000001R",
+    "periodo_devengo": "2027-01",
+    "bruto": 2000.0,
+    "irpf_retenido": 220.0,
+    "ss_trabajador": 140.0,
+    "ss_empresa": 620.0,
+    "liquido_a_percibir": 1640.0,
+    "fecha_pago_nomina": "2027-01-28",
+    "fecha_cargo_tgss": "2027-02-26"
+  },
+  "esperado": {
+    "coste_empresa_mes": 2620.0,
+    "total_tgss_mes_vencido": 760.0,
+    "modelo_111_retencion": 220.0,
+    "cuentas_pgc": [
+      "6400",
+      "6420",
+      "4751",
+      "4760",
+      "4650",
+      "5720"
+    ]
+  }
+}
